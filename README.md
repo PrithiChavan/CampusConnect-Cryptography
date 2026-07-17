@@ -1,11 +1,5 @@
 # CampusConnect Cryptographic Protocol Implementation & Network Security Threat Analysis
 
-## Student Details
-
-- Name: ___________________
-- Roll Number: ___________________
-
----
 
 # Task 1 – RSA Implementation
 
